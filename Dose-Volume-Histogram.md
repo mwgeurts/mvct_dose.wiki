@@ -1,0 +1,5 @@
+The dose volume histogram can saved as a .csv file by clicking "Export DVH".  A window will appear prompting the user to select the file name and path to save the file.
+
+The first row of the DVH Excel file starts with a hash symbol (#) with the file name written in the second column.  The second row lists each structure, structure number (in parentheses), and structure volume (in cc) in 2 on. For all remaining rows, the normalized cumulative dose histogram is reported, with the first column containing the dose bin (in Gy) and each subsequent column containing the relative volume percentage for that dose.  The tool will always compute 1001 bins equally spaced between zero and the maximum dose.
+
+Finally, it should be noted that this tool currently does not consider partial voxels, and will therefore differ slightly from other treatment planning systems in volume or DVH calculation.
