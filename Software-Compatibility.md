@@ -1,0 +1,1 @@
+This application has been validated using TomoTherapy version 4.2 and 5.0 patient archives on Macintosh OSX 10.10 (Yosemite) and MATLAB version 8.4 and 8.5.  Exported DICOM RT Dose images have been validated in MIM version 6.4.  Only HFS CT images have been tested at this time.
