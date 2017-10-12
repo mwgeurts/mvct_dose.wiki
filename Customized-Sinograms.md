@@ -1,0 +1,5 @@
+By default, the MVCT Dose Calculator Tool assumes the MVCT is acquired with all MLC leaves open.  However, customized MLC leaf pattern may be used for dose calculation.  To use a custom leaf pattern, select a beam model and click the radio button labelled "Custom Sinogram". Two inputs will become available: a file browser (to select the MLC sinogram) and projection rate.  
+
+The custom sinogram file must be a binary file containing 64 x n leaf open times, where n is the number of projections.  Each leaf open time can be single (32-bit) or double (64-bit), big or little endian, and must be between zero (leaf closed) and one (leaf open).  The recommended format is single little endian values. The projection rate value will determine the length of each projection, and the scan length/gantry period will determine the total number of projections needed.  
+
+If the provided sinogram contains fewer projections than what is needed based on the scan selection, the remaining projections will assume all leaves are closed.  If the provided sinogram contains more projections, the sinogram will be truncated based on the length needed to deliver the scan.
